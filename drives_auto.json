@@ -1,5 +1,5 @@
 {
-"updated": "2026-11-27T18:57Z",
+"updated": "2026-11-28T17:31Z",
 "season": 2026,
 "drives": [
 {
@@ -156,7 +156,7 @@
 "X": [
 "Luther Burden III",
 10,
-93
+94
 ],
 "Z": [
 "Rome Odunze",
@@ -630,7 +630,7 @@
 "QB": [
 "Deshaun Watson",
 4,
-82
+83
 ],
 "RB": [
 "Quinshon Judkins",
@@ -966,7 +966,7 @@
 },
 "coach": "Brian Schottenheimer",
 "tr": {
-"ol": 87,
+"ol": 88,
 "dr": 78
 }
 },
@@ -1008,7 +1008,7 @@
 "Z": [
 "Luther Burden III",
 10,
-93
+94
 ],
 "SL": [
 "Kalif Raymond",
@@ -1114,7 +1114,7 @@
 "QB": [
 "Jacoby Brissett",
 11,
-81
+82
 ],
 "RB": [
 "Jeremiyah Love",
@@ -1356,7 +1356,7 @@
 "QB": [
 "Deshaun Watson",
 4,
-82
+83
 ],
 "RB": [
 "Quinshon Judkins",
@@ -1603,7 +1603,7 @@ null
 "RB": [
 "Kyren Williams",
 23,
-85
+86
 ],
 "X": [
 "Puka Nacua",
@@ -1813,7 +1813,7 @@ null
 },
 "coach": "Mike Macdonald",
 "tr": {
-"ol": 75,
+"ol": 74,
 "dr": 82
 }
 },
@@ -1935,7 +1935,7 @@ null
 "coach": "Todd Bowles",
 "tr": {
 "ol": 78,
-"dr": 85
+"dr": 87
 }
 },
 {
@@ -1961,7 +1961,7 @@ null
 "QB": [
 "Tyler Huntley",
 5,
-84
+85
 ],
 "RB": [
 "Derrick Henry",
@@ -2087,7 +2087,7 @@ null
 "RB": [
 "Kyren Williams",
 23,
-85
+86
 ],
 "X": [
 "Puka Nacua",
@@ -2177,7 +2177,7 @@ null
 "coach": "Sean McVay",
 "tr": {
 "ol": 86,
-"dr": 87
+"dr": 86
 }
 },
 {
@@ -2334,7 +2334,7 @@ null
 "X": [
 "DK Metcalf",
 4,
-90
+91
 ],
 "Z": [
 "Michael Pittman",
@@ -2344,7 +2344,7 @@ null
 "SL": [
 "Roman Wilson",
 14,
-82
+84
 ],
 "TE": [
 "Darnell Washington",
@@ -2418,7 +2418,7 @@ null
 },
 "coach": "Mike McCarthy",
 "tr": {
-"ol": 82,
+"ol": 81,
 "dr": 83
 }
 },
@@ -2450,7 +2450,7 @@ null
 "RB": [
 "Kyren Williams",
 23,
-85
+86
 ],
 "X": [
 "Puka Nacua",
@@ -2656,7 +2656,7 @@ null
 },
 "coach": "Brian Schottenheimer",
 "tr": {
-"ol": 87,
+"ol": 88,
 "dr": 84
 }
 },
@@ -2777,7 +2777,7 @@ null
 },
 "coach": "Brian Schottenheimer",
 "tr": {
-"ol": 87,
+"ol": 88,
 "dr": 80
 }
 },
@@ -2804,7 +2804,7 @@ null
 "QB": [
 "Bo Nix",
 10,
-85
+81
 ],
 "RB": [
 "J.K. Dobbins",
@@ -2814,7 +2814,7 @@ null
 "X": [
 "Jaylen Waddle",
 17,
-89
+90
 ],
 "Z": [
 "Courtland Sutton",
@@ -2898,7 +2898,7 @@ null
 },
 "coach": "Sean Payton",
 "tr": {
-"ol": 85,
+"ol": 83,
 "dr": 90
 }
 },
@@ -2940,7 +2940,7 @@ null
 "Z": [
 "Keenan Allen",
 3,
-91
+90
 ],
 "SL": [
 "Darius Slayton",
@@ -3167,7 +3167,7 @@ null
 "QB": [
 "Tyler Shough",
 6,
-83
+84
 ],
 "RB": [
 "Travis Etienne",
@@ -3313,7 +3313,7 @@ null
 "TE": [
 "Dalton Kincaid",
 86,
-91
+92
 ],
 "LT": [
 "Dion Dawkins",
