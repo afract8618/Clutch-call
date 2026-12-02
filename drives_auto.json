@@ -1,5 +1,5 @@
 {
-"updated": "2026-11-28T17:31Z",
+"updated": "2026-12-02T06:53Z",
 "season": 2026,
 "drives": [
 {
@@ -40,7 +40,7 @@
 "Z": [
 "Darius Cooper",
 80,
-85
+84
 ],
 "SL": [
 "Makai Lemon",
@@ -50,7 +50,7 @@
 "TE": [
 "Dallas Goedert",
 88,
-88
+87
 ],
 "LT": [
 "Jordan Mailata",
@@ -120,7 +120,7 @@
 "coach": "Nick Sirianni",
 "tr": {
 "ol": 74,
-"dr": 74
+"dr": 73
 }
 },
 {
@@ -151,12 +151,12 @@
 "RB": [
 "D'Andre Swift",
 4,
-84
+83
 ],
 "X": [
 "Luther Burden III",
 10,
-94
+93
 ],
 "Z": [
 "Rome Odunze",
@@ -240,8 +240,129 @@
 },
 "coach": "Ben Johnson",
 "tr": {
-"ol": 84,
-"dr": 76
+"ol": 83,
+"dr": 75
+}
+},
+{
+"id": "a202612balhoubal",
+"game": "2026 · Week 12",
+"date": "Nov 29, 2026",
+"team": "Ravens",
+"opp": "Texans",
+"my": 23,
+"op": 23,
+"t": 174,
+"yl": 28,
+"to": 2,
+"w": "dome",
+"late": false,
+"week": 12,
+"real": {
+"res": "tie",
+"short": "Missed 41-yd FG, game ended tied",
+"text": "Tied with 2:54 left at their own 28, the Ravens went 9 plays. Riley Patterson's 41-yard try with 0:16 left missed. Final in overtime: Ravens 23, Texans 23."
+},
+"roster": {
+"QB": [
+"Jacoby Brissett",
+11,
+83
+],
+"RB": [
+"Derrick Henry",
+22,
+75
+],
+"X": [
+"Zay Flowers",
+4,
+94
+],
+"Z": [
+"Rashod Bateman",
+7,
+89
+],
+"SL": [
+"Ja'Kobi Lane",
+6,
+78
+],
+"TE": [
+"Mark Andrews",
+89,
+87
+],
+"LT": [
+"Ronnie Stanley",
+79
+],
+"LG": [
+"John Simpson",
+74
+],
+"C": [
+"Cam Jurgens",
+64
+],
+"RG": [
+"Emery Jones Jr.",
+51
+],
+"RT": [
+"Roger Rosengarten",
+70
+],
+"DE1": [
+"Will Anderson Jr.",
+51
+],
+"DT1": [
+"Tommy Togiai",
+72
+],
+"DT2": [
+"Sheldon Rankins",
+98
+],
+"DE2": [
+"Danielle Hunter",
+55
+],
+"LB1": [
+"Jake Hansen",
+35
+],
+"LB2": [
+"Henry To'oTo'o",
+39
+],
+"LB3": [
+"Wade Woodaz",
+30
+],
+"CB1": [
+"Derek Stingley Jr.",
+24
+],
+"CB2": [
+"Kamari Lassiter",
+3
+],
+"S1": [
+"Reed Blankenship",
+6
+],
+"S2": [
+"Calen Bullock",
+2
+]
+},
+"coach": "Jesse Minter",
+"tr": {
+"ol": 80,
+"dr": 83
 }
 },
 {
@@ -267,22 +388,22 @@
 "QB": [
 "Jayden Daniels",
 5,
-84
+85
 ],
 "RB": [
 "Rachaad White",
 1,
-77
+78
 ],
 "X": [
 "Stefon Diggs",
 3,
-90
+91
 ],
 "Z": [
 "Antonio Williams",
 14,
-90
+91
 ],
 "SL": [
 "Treylon Burks",
@@ -292,7 +413,7 @@
 "TE": [
 "Chig Okonkwo",
 85,
-87
+88
 ],
 "LT": [
 "Brandon Coleman",
@@ -361,8 +482,8 @@
 },
 "coach": "Dan Quinn",
 "tr": {
-"ol": 82,
-"dr": 81
+"ol": 83,
+"dr": 82
 }
 },
 {
@@ -388,22 +509,22 @@
 "QB": [
 "Jayden Daniels",
 5,
-84
+85
 ],
 "RB": [
 "Rachaad White",
 1,
-77
+78
 ],
 "X": [
 "Stefon Diggs",
 3,
-90
+91
 ],
 "Z": [
 "Antonio Williams",
 14,
-90
+91
 ],
 "SL": [
 "Treylon Burks",
@@ -413,7 +534,7 @@
 "TE": [
 "Chig Okonkwo",
 85,
-87
+88
 ],
 "LT": [
 "Brandon Coleman",
@@ -482,7 +603,7 @@
 },
 "coach": "Dan Quinn",
 "tr": {
-"ol": 82,
+"ol": 83,
 "dr": 83
 }
 },
@@ -509,7 +630,7 @@
 "QB": [
 "Bryce Young",
 9,
-85
+86
 ],
 "RB": [
 "Chuba Hubbard",
@@ -524,7 +645,7 @@
 "Z": [
 "Jalen Coker",
 18,
-90
+92
 ],
 "SL": [
 "Xavier Legette",
@@ -534,7 +655,7 @@
 "TE": [
 "Tommy Tremble",
 82,
-83
+82
 ],
 "LT": [
 "Rasheed Walker",
@@ -603,8 +724,8 @@
 },
 "coach": "Dave Canales",
 "tr": {
-"ol": 80,
-"dr": 80
+"ol": 82,
+"dr": 79
 }
 },
 {
@@ -635,7 +756,7 @@
 "RB": [
 "Quinshon Judkins",
 10,
-79
+81
 ],
 "X": [
 "Denzel Boston",
@@ -650,7 +771,7 @@
 "SL": [
 "Jerry Jeudy",
 3,
-85
+87
 ],
 "TE": [
 "Harold Fannin Jr.",
@@ -725,7 +846,7 @@
 "coach": "Todd Monken",
 "tr": {
 "ol": 73,
-"dr": 84
+"dr": 83
 }
 },
 {
@@ -756,7 +877,7 @@
 "RB": [
 "Quinshon Judkins",
 10,
-79
+81
 ],
 "X": [
 "Denzel Boston",
@@ -771,7 +892,7 @@
 "SL": [
 "Jerry Jeudy",
 3,
-85
+87
 ],
 "TE": [
 "Harold Fannin Jr.",
@@ -846,7 +967,7 @@
 "coach": "Todd Monken",
 "tr": {
 "ol": 73,
-"dr": 80
+"dr": 79
 }
 },
 {
@@ -892,7 +1013,7 @@
 "SL": [
 "Ryan Flournoy",
 19,
-91
+90
 ],
 "TE": [
 "Jake Ferguson",
@@ -967,7 +1088,7 @@
 "coach": "Brian Schottenheimer",
 "tr": {
 "ol": 88,
-"dr": 78
+"dr": 77
 }
 },
 {
@@ -998,7 +1119,7 @@
 "RB": [
 "D'Andre Swift",
 4,
-84
+83
 ],
 "X": [
 "Rome Odunze",
@@ -1008,7 +1129,7 @@
 "Z": [
 "Luther Burden III",
 10,
-94
+93
 ],
 "SL": [
 "Kalif Raymond",
@@ -1087,8 +1208,8 @@
 },
 "coach": "Ben Johnson",
 "tr": {
-"ol": 84,
-"dr": 88
+"ol": 83,
+"dr": 87
 }
 },
 {
@@ -1114,7 +1235,7 @@
 "QB": [
 "Jacoby Brissett",
 11,
-82
+83
 ],
 "RB": [
 "Jeremiyah Love",
@@ -1129,7 +1250,7 @@
 "Z": [
 "Kendrick Bourne",
 17,
-84
+83
 ],
 "SL": [
 "Reggie Virgil",
@@ -1139,7 +1260,7 @@
 "TE": [
 "Trey McBride",
 85,
-93
+94
 ],
 "LT": [
 "Jayden Williams",
@@ -1209,7 +1330,7 @@
 "coach": "Mike LaFleur",
 "tr": {
 "ol": 78,
-"dr": 74
+"dr": 73
 }
 },
 {
@@ -1240,7 +1361,7 @@
 "RB": [
 "Chase Brown",
 30,
-85
+84
 ],
 "X": [
 "Ja'Marr Chase",
@@ -1260,7 +1381,7 @@
 "TE": [
 "Mike Gesicki",
 88,
-88
+87
 ],
 "LT": [
 "Orlando Brown",
@@ -1361,7 +1482,7 @@
 "RB": [
 "Quinshon Judkins",
 10,
-79
+81
 ],
 "X": [
 "Denzel Boston",
@@ -1376,7 +1497,7 @@
 "SL": [
 "Jerry Jeudy",
 3,
-85
+87
 ],
 "TE": [
 "Harold Fannin Jr.",
@@ -1482,7 +1603,7 @@
 "RB": [
 "Jahmyr Gibbs",
 0,
-90
+89
 ],
 "X": [
 "Amon-Ra St. Brown",
@@ -1502,7 +1623,7 @@
 "TE": [
 "Sam LaPorta",
 87,
-92
+91
 ],
 "LT": [
 "Penei Sewell",
@@ -1522,7 +1643,7 @@
 ],
 "RT": [
 "Blake Miller",
-null
+76
 ],
 "DE1": [
 "Karl Brooks",
@@ -1572,7 +1693,7 @@ null
 "coach": "Dan Campbell",
 "tr": {
 "ol": 86,
-"dr": 86
+"dr": 85
 }
 },
 {
@@ -1603,12 +1724,12 @@ null
 "RB": [
 "Kyren Williams",
 23,
-86
+85
 ],
 "X": [
 "Puka Nacua",
 12,
-94
+93
 ],
 "Z": [
 "Davante Adams",
@@ -1623,7 +1744,7 @@ null
 "TE": [
 "Colby Parkinson",
 84,
-76
+77
 ],
 "LT": [
 "David Quessenberry",
@@ -1693,7 +1814,7 @@ null
 "coach": "Sean McVay",
 "tr": {
 "ol": 86,
-"dr": 73
+"dr": 74
 }
 },
 {
@@ -1719,7 +1840,7 @@ null
 "QB": [
 "Sam Darnold",
 14,
-79
+78
 ],
 "RB": [
 "Emanuel Wilson",
@@ -1734,12 +1855,12 @@ null
 "Z": [
 "Rashid Shaheed",
 22,
-80
+79
 ],
 "SL": [
 "Cooper Kupp",
 10,
-84
+86
 ],
 "TE": [
 "AJ Barner",
@@ -1850,22 +1971,22 @@ null
 "X": [
 "Emeka Egbuka",
 2,
-86
+88
 ],
 "Z": [
 "Chris Godwin Jr.",
 14,
-84
+86
 ],
 "SL": [
 "Ted Hurst III",
 17,
-82
+84
 ],
 "TE": [
 "Cade Otton",
 88,
-82
+84
 ],
 "LT": [
 "Tristan Wirfs",
@@ -2055,8 +2176,8 @@ null
 },
 "coach": "Jesse Minter",
 "tr": {
-"ol": 79,
-"dr": 79
+"ol": 80,
+"dr": 78
 }
 },
 {
@@ -2087,12 +2208,12 @@ null
 "RB": [
 "Kyren Williams",
 23,
-86
+85
 ],
 "X": [
 "Puka Nacua",
 12,
-94
+93
 ],
 "Z": [
 "Davante Adams",
@@ -2107,7 +2228,7 @@ null
 "TE": [
 "Colby Parkinson",
 84,
-76
+77
 ],
 "LT": [
 "Alaric Jackson",
@@ -2228,7 +2349,7 @@ null
 "TE": [
 "Dallas Goedert",
 88,
-88
+87
 ],
 "LT": [
 "Jordan Mailata",
@@ -2324,17 +2445,17 @@ null
 "QB": [
 "Aaron Rodgers",
 8,
-79
+80
 ],
 "RB": [
 "Jaylen Warren",
 30,
-87
+86
 ],
 "X": [
 "DK Metcalf",
 4,
-91
+90
 ],
 "Z": [
 "Michael Pittman",
@@ -2344,12 +2465,12 @@ null
 "SL": [
 "Roman Wilson",
 14,
-84
+83
 ],
 "TE": [
 "Darnell Washington",
 80,
-85
+84
 ],
 "LT": [
 "Troy Fautanu",
@@ -2419,7 +2540,7 @@ null
 "coach": "Mike McCarthy",
 "tr": {
 "ol": 81,
-"dr": 83
+"dr": 84
 }
 },
 {
@@ -2450,12 +2571,12 @@ null
 "RB": [
 "Kyren Williams",
 23,
-86
+85
 ],
 "X": [
 "Puka Nacua",
 12,
-94
+93
 ],
 "Z": [
 "Davante Adams",
@@ -2470,7 +2591,7 @@ null
 "TE": [
 "Colby Parkinson",
 84,
-76
+77
 ],
 "LT": [
 "Alaric Jackson",
@@ -2536,7 +2657,7 @@ null
 "coach": "Sean McVay",
 "tr": {
 "ol": 86,
-"dr": 76
+"dr": 75
 }
 },
 {
@@ -2582,7 +2703,7 @@ null
 "SL": [
 "Ryan Flournoy",
 19,
-91
+90
 ],
 "TE": [
 "Jake Ferguson",
@@ -2657,7 +2778,7 @@ null
 "coach": "Brian Schottenheimer",
 "tr": {
 "ol": 88,
-"dr": 84
+"dr": 83
 }
 },
 {
@@ -2703,7 +2824,7 @@ null
 "SL": [
 "Ryan Flournoy",
 19,
-91
+90
 ],
 "TE": [
 "Jake Ferguson",
@@ -2778,7 +2899,7 @@ null
 "coach": "Brian Schottenheimer",
 "tr": {
 "ol": 88,
-"dr": 80
+"dr": 79
 }
 },
 {
@@ -2829,7 +2950,7 @@ null
 "TE": [
 "Evan Engram",
 1,
-83
+82
 ],
 "LT": [
 "Garett Bolles",
@@ -2898,7 +3019,7 @@ null
 },
 "coach": "Sean Payton",
 "tr": {
-"ol": 83,
+"ol": 84,
 "dr": 90
 }
 },
@@ -2930,12 +3051,12 @@ null
 "RB": [
 "Jonathan Taylor",
 28,
-83
+85
 ],
 "X": [
 "Josh Downs",
 12,
-91
+90
 ],
 "Z": [
 "Keenan Allen",
@@ -2950,7 +3071,7 @@ null
 "TE": [
 "Tyler Warren",
 84,
-86
+88
 ],
 "LT": [
 "Bernhard Raimann",
@@ -3020,7 +3141,7 @@ null
 "coach": "Shane Steichen",
 "tr": {
 "ol": 80,
-"dr": 84
+"dr": 83
 }
 },
 {
@@ -3071,7 +3192,7 @@ null
 "TE": [
 "Dallas Goedert",
 88,
-88
+87
 ],
 "LT": [
 "Jordan Mailata",
@@ -3172,12 +3293,12 @@ null
 "RB": [
 "Travis Etienne",
 3,
-72
+74
 ],
 "X": [
 "Chris Olave",
 12,
-94
+95
 ],
 "Z": [
 "Devaughn Vele",
@@ -3192,7 +3313,7 @@ null
 "TE": [
 "Juwan Johnson",
 83,
-87
+86
 ],
 "LT": [
 "Kelvin Banks Jr.",
@@ -3261,8 +3382,8 @@ null
 },
 "coach": "Kellen Moore",
 "tr": {
-"ol": 77,
-"dr": 76
+"ol": 76,
+"dr": 75
 }
 },
 {
@@ -3288,7 +3409,7 @@ null
 "QB": [
 "Josh Allen",
 17,
-87
+88
 ],
 "RB": [
 "James Cook",
@@ -3313,7 +3434,7 @@ null
 "TE": [
 "Dalton Kincaid",
 86,
-92
+91
 ],
 "LT": [
 "Dion Dawkins",
@@ -3383,7 +3504,7 @@ null
 "coach": "Joe Brady",
 "tr": {
 "ol": 86,
-"dr": 84
+"dr": 83
 }
 }
 ]
