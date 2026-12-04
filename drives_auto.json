@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-03T11:33Z",
+"updated": "2026-12-04T17:56Z",
 "season": 2026,
 "drives": [
 {
@@ -166,7 +166,7 @@
 "SL": [
 "Kalif Raymond",
 14,
-87
+86
 ],
 "TE": [
 "Colston Loveland",
@@ -393,7 +393,7 @@
 "RB": [
 "Rachaad White",
 1,
-78
+77
 ],
 "X": [
 "Stefon Diggs",
@@ -403,7 +403,7 @@
 "Z": [
 "Antonio Williams",
 14,
-91
+90
 ],
 "SL": [
 "Treylon Burks",
@@ -413,7 +413,7 @@
 "TE": [
 "Chig Okonkwo",
 85,
-88
+87
 ],
 "LT": [
 "Brandon Coleman",
@@ -514,7 +514,7 @@
 "RB": [
 "Rachaad White",
 1,
-78
+77
 ],
 "X": [
 "Stefon Diggs",
@@ -524,7 +524,7 @@
 "Z": [
 "Antonio Williams",
 14,
-91
+90
 ],
 "SL": [
 "Treylon Burks",
@@ -534,7 +534,7 @@
 "TE": [
 "Chig Okonkwo",
 85,
-88
+87
 ],
 "LT": [
 "Brandon Coleman",
@@ -761,7 +761,7 @@
 "X": [
 "Denzel Boston",
 12,
-92
+91
 ],
 "Z": [
 "KC Concepcion",
@@ -882,7 +882,7 @@
 "X": [
 "Denzel Boston",
 12,
-92
+91
 ],
 "Z": [
 "KC Concepcion",
@@ -1134,7 +1134,7 @@
 "SL": [
 "Kalif Raymond",
 14,
-87
+86
 ],
 "TE": [
 "Colston Loveland",
@@ -1487,7 +1487,7 @@
 "X": [
 "Denzel Boston",
 12,
-92
+91
 ],
 "Z": [
 "KC Concepcion",
@@ -1734,7 +1734,7 @@
 "Z": [
 "Davante Adams",
 17,
-91
+90
 ],
 "SL": [
 "Jordan Whittington",
@@ -1744,7 +1744,7 @@
 "TE": [
 "Colby Parkinson",
 84,
-77
+79
 ],
 "LT": [
 "David Quessenberry",
@@ -2218,7 +2218,7 @@
 "Z": [
 "Davante Adams",
 17,
-91
+90
 ],
 "SL": [
 "Jordan Whittington",
@@ -2228,7 +2228,7 @@
 "TE": [
 "Colby Parkinson",
 84,
-77
+79
 ],
 "LT": [
 "Alaric Jackson",
@@ -2419,7 +2419,7 @@
 "coach": "Nick Sirianni",
 "tr": {
 "ol": 74,
-"dr": 89
+"dr": 90
 }
 },
 {
@@ -2581,7 +2581,7 @@
 "Z": [
 "Davante Adams",
 17,
-91
+90
 ],
 "SL": [
 "Jordan Whittington",
@@ -2591,7 +2591,7 @@
 "TE": [
 "Colby Parkinson",
 84,
-77
+79
 ],
 "LT": [
 "Alaric Jackson",
@@ -3020,7 +3020,7 @@
 "coach": "Sean Payton",
 "tr": {
 "ol": 84,
-"dr": 90
+"dr": 89
 }
 },
 {
@@ -3056,7 +3056,7 @@
 "X": [
 "Josh Downs",
 12,
-90
+92
 ],
 "Z": [
 "Keenan Allen",
