@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-07T22:50Z",
+"updated": "2026-12-08T21:21Z",
 "season": 2026,
 "drives": [
 {
@@ -1329,7 +1329,7 @@
 },
 "coach": "Brian Schottenheimer",
 "tr": {
-"ol": 88,
+"ol": 87,
 "dr": 76
 }
 },
@@ -2055,7 +2055,7 @@
 },
 "coach": "Sean McVay",
 "tr": {
-"ol": 86,
+"ol": 87,
 "dr": 74
 }
 },
@@ -2082,12 +2082,12 @@
 "QB": [
 "Sam Darnold",
 14,
-78
+80
 ],
 "RB": [
 "Emanuel Wilson",
 23,
-85
+86
 ],
 "X": [
 "Jaxon Smith-Njigba",
@@ -2097,7 +2097,7 @@
 "Z": [
 "Rashid Shaheed",
 22,
-80
+81
 ],
 "SL": [
 "Cooper Kupp",
@@ -2107,7 +2107,7 @@
 "TE": [
 "AJ Barner",
 88,
-82
+84
 ],
 "LT": [
 "Charles Cross",
@@ -2539,7 +2539,7 @@
 },
 "coach": "Sean McVay",
 "tr": {
-"ol": 86,
+"ol": 87,
 "dr": 84
 }
 },
@@ -2898,7 +2898,7 @@
 },
 "coach": "Sean McVay",
 "tr": {
-"ol": 86,
+"ol": 87,
 "dr": 75
 }
 },
@@ -3019,7 +3019,7 @@
 },
 "coach": "Brian Schottenheimer",
 "tr": {
-"ol": 88,
+"ol": 87,
 "dr": 83
 }
 },
@@ -3140,7 +3140,7 @@
 },
 "coach": "Brian Schottenheimer",
 "tr": {
-"ol": 88,
+"ol": 87,
 "dr": 80
 }
 },
@@ -3172,7 +3172,7 @@
 "RB": [
 "J.K. Dobbins",
 27,
-83
+82
 ],
 "X": [
 "Jaylen Waddle",
