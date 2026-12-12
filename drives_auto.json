@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-08T21:21Z",
+"updated": "2026-12-12T02:27Z",
 "season": 2026,
 "drives": [
 {
@@ -240,7 +240,7 @@
 },
 "coach": "Mike McCarthy",
 "tr": {
-"ol": 81,
+"ol": 80,
 "dr": 83
 }
 },
@@ -282,7 +282,7 @@
 "Z": [
 "Darius Cooper",
 80,
-85
+84
 ],
 "SL": [
 "Makai Lemon",
@@ -846,7 +846,7 @@
 "coach": "Dan Quinn",
 "tr": {
 "ol": 83,
-"dr": 82
+"dr": 81
 }
 },
 {
@@ -2707,7 +2707,7 @@
 "SL": [
 "Roman Wilson",
 14,
-85
+84
 ],
 "TE": [
 "Darnell Washington",
@@ -2781,7 +2781,7 @@
 },
 "coach": "Mike McCarthy",
 "tr": {
-"ol": 81,
+"ol": 80,
 "dr": 86
 }
 },
@@ -3298,12 +3298,12 @@
 "X": [
 "Josh Downs",
 12,
-92
+91
 ],
 "Z": [
 "Keenan Allen",
 3,
-92
+91
 ],
 "SL": [
 "Darius Slayton",
