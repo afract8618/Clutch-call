@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-14T00:52Z",
+"updated": "2026-12-15T06:36Z",
 "season": 2026,
 "drives": [
 {
@@ -146,7 +146,7 @@
 "QB": [
 "Baker Mayfield",
 6,
-79
+78
 ],
 "RB": [
 "Bucky Irving",
@@ -161,7 +161,7 @@
 "Z": [
 "Chris Godwin Jr.",
 14,
-86
+85
 ],
 "SL": [
 "Ted Hurst III",
@@ -240,7 +240,7 @@
 },
 "coach": "Todd Bowles",
 "tr": {
-"ol": 79,
+"ol": 78,
 "dr": 79
 }
 },
@@ -272,7 +272,7 @@
 "RB": [
 "Tyler Allgeier",
 22,
-78
+77
 ],
 "X": [
 "Simi Fehoko",
@@ -287,7 +287,7 @@
 "SL": [
 "Reggie Virgil",
 82,
-79
+78
 ],
 "TE": [
 "Trey McBride",
@@ -388,7 +388,7 @@
 "QB": [
 "Mason Rudolph",
 2,
-74
+81
 ],
 "RB": [
 "Jaylen Warren",
@@ -398,7 +398,7 @@
 "X": [
 "DK Metcalf",
 4,
-91
+92
 ],
 "Z": [
 "Michael Pittman",
@@ -413,7 +413,7 @@
 "TE": [
 "Pat Freiermuth",
 88,
-86
+88
 ],
 "LT": [
 "Troy Fautanu",
@@ -630,7 +630,7 @@
 "QB": [
 "Caleb Williams",
 18,
-90
+89
 ],
 "RB": [
 "D'Andre Swift",
@@ -650,7 +650,7 @@
 "SL": [
 "Kalif Raymond",
 14,
-88
+87
 ],
 "TE": [
 "Colston Loveland",
@@ -724,8 +724,8 @@
 },
 "coach": "Ben Johnson",
 "tr": {
-"ol": 84,
-"dr": 77
+"ol": 83,
+"dr": 76
 }
 },
 {
@@ -756,7 +756,7 @@
 "RB": [
 "Derrick Henry",
 22,
-74
+75
 ],
 "X": [
 "Zay Flowers",
@@ -882,7 +882,7 @@
 "X": [
 "Stefon Diggs",
 3,
-92
+91
 ],
 "Z": [
 "Antonio Williams",
@@ -1003,7 +1003,7 @@
 "X": [
 "Stefon Diggs",
 3,
-92
+91
 ],
 "Z": [
 "Antonio Williams",
@@ -1088,7 +1088,7 @@
 "coach": "Dan Quinn",
 "tr": {
 "ol": 84,
-"dr": 81
+"dr": 80
 }
 },
 {
@@ -1114,7 +1114,7 @@
 "QB": [
 "Bryce Young",
 9,
-86
+88
 ],
 "RB": [
 "Chuba Hubbard",
@@ -1129,7 +1129,7 @@
 "Z": [
 "Jalen Coker",
 18,
-93
+92
 ],
 "SL": [
 "Xavier Legette",
@@ -1260,7 +1260,7 @@
 "TE": [
 "Harold Fannin Jr.",
 44,
-93
+92
 ],
 "LT": [
 "Spencer Fano",
@@ -1381,7 +1381,7 @@
 "TE": [
 "Harold Fannin Jr.",
 44,
-93
+92
 ],
 "LT": [
 "Spencer Fano",
@@ -1571,7 +1571,7 @@
 },
 "coach": "Brian Schottenheimer",
 "tr": {
-"ol": 87,
+"ol": 86,
 "dr": 80
 }
 },
@@ -1598,7 +1598,7 @@
 "QB": [
 "Caleb Williams",
 18,
-90
+89
 ],
 "RB": [
 "D'Andre Swift",
@@ -1618,7 +1618,7 @@
 "SL": [
 "Kalif Raymond",
 14,
-88
+87
 ],
 "TE": [
 "Colston Loveland",
@@ -1692,7 +1692,7 @@
 },
 "coach": "Ben Johnson",
 "tr": {
-"ol": 84,
+"ol": 83,
 "dr": 87
 }
 },
@@ -1739,7 +1739,7 @@
 "SL": [
 "Reggie Virgil",
 82,
-79
+78
 ],
 "TE": [
 "Trey McBride",
@@ -1986,7 +1986,7 @@
 "TE": [
 "Harold Fannin Jr.",
 44,
-93
+92
 ],
 "LT": [
 "Spencer Fano",
@@ -2092,7 +2092,7 @@
 "X": [
 "Amon-Ra St. Brown",
 14,
-95
+94
 ],
 "Z": [
 "Jameson Williams",
@@ -2177,7 +2177,7 @@
 "coach": "Dan Campbell",
 "tr": {
 "ol": 85,
-"dr": 86
+"dr": 84
 }
 },
 {
@@ -2203,7 +2203,7 @@
 "QB": [
 "Matthew Stafford",
 9,
-87
+86
 ],
 "RB": [
 "Kyren Williams",
@@ -2213,7 +2213,7 @@
 "X": [
 "Puka Nacua",
 12,
-93
+92
 ],
 "Z": [
 "Davante Adams",
@@ -2228,7 +2228,7 @@
 "TE": [
 "Colby Parkinson",
 84,
-78
+80
 ],
 "LT": [
 "David Quessenberry",
@@ -2297,7 +2297,7 @@
 },
 "coach": "Sean McVay",
 "tr": {
-"ol": 87,
+"ol": 86,
 "dr": 74
 }
 },
@@ -2324,12 +2324,12 @@
 "QB": [
 "Sam Darnold",
 14,
-80
+84
 ],
 "RB": [
 "Emanuel Wilson",
 23,
-86
+87
 ],
 "X": [
 "Jaxon Smith-Njigba",
@@ -2339,7 +2339,7 @@
 "Z": [
 "Rashid Shaheed",
 22,
-80
+81
 ],
 "SL": [
 "Cooper Kupp",
@@ -2349,7 +2349,7 @@
 "TE": [
 "AJ Barner",
 88,
-83
+84
 ],
 "LT": [
 "Charles Cross",
@@ -2418,7 +2418,7 @@
 },
 "coach": "Mike Macdonald",
 "tr": {
-"ol": 74,
+"ol": 75,
 "dr": 84
 }
 },
@@ -2460,7 +2460,7 @@
 "Z": [
 "Chris Godwin Jr.",
 14,
-86
+85
 ],
 "SL": [
 "Ted Hurst III",
@@ -2539,7 +2539,7 @@
 },
 "coach": "Todd Bowles",
 "tr": {
-"ol": 79,
+"ol": 78,
 "dr": 87
 }
 },
@@ -2571,7 +2571,7 @@
 "RB": [
 "Derrick Henry",
 22,
-74
+75
 ],
 "X": [
 "Zay Flowers",
@@ -2586,7 +2586,7 @@
 "SL": [
 "Devontez Walker",
 81,
-80
+79
 ],
 "TE": [
 "Mark Andrews",
@@ -2687,7 +2687,7 @@
 "QB": [
 "Matthew Stafford",
 9,
-87
+86
 ],
 "RB": [
 "Kyren Williams",
@@ -2697,7 +2697,7 @@
 "X": [
 "Puka Nacua",
 12,
-93
+92
 ],
 "Z": [
 "Davante Adams",
@@ -2712,7 +2712,7 @@
 "TE": [
 "Colby Parkinson",
 84,
-78
+80
 ],
 "LT": [
 "Alaric Jackson",
@@ -2781,7 +2781,7 @@
 },
 "coach": "Sean McVay",
 "tr": {
-"ol": 87,
+"ol": 86,
 "dr": 83
 }
 },
@@ -2808,7 +2808,7 @@
 "QB": [
 "Jalen Hurts",
 1,
-81
+80
 ],
 "RB": [
 "Saquon Barkley",
@@ -2903,7 +2903,7 @@
 "coach": "Nick Sirianni",
 "tr": {
 "ol": 74,
-"dr": 89
+"dr": 90
 }
 },
 {
@@ -2939,7 +2939,7 @@
 "X": [
 "DK Metcalf",
 4,
-91
+92
 ],
 "Z": [
 "Michael Pittman",
@@ -3050,7 +3050,7 @@
 "QB": [
 "Matthew Stafford",
 9,
-87
+86
 ],
 "RB": [
 "Kyren Williams",
@@ -3060,7 +3060,7 @@
 "X": [
 "Puka Nacua",
 12,
-93
+92
 ],
 "Z": [
 "Davante Adams",
@@ -3075,7 +3075,7 @@
 "TE": [
 "Colby Parkinson",
 84,
-78
+80
 ],
 "LT": [
 "Alaric Jackson",
@@ -3140,7 +3140,7 @@
 },
 "coach": "Sean McVay",
 "tr": {
-"ol": 87,
+"ol": 86,
 "dr": 75
 }
 },
@@ -3261,7 +3261,7 @@
 },
 "coach": "Brian Schottenheimer",
 "tr": {
-"ol": 87,
+"ol": 86,
 "dr": 82
 }
 },
@@ -3382,7 +3382,7 @@
 },
 "coach": "Brian Schottenheimer",
 "tr": {
-"ol": 87,
+"ol": 86,
 "dr": 79
 }
 },
@@ -3409,7 +3409,7 @@
 "QB": [
 "Bo Nix",
 10,
-84
+83
 ],
 "RB": [
 "J.K. Dobbins",
@@ -3429,7 +3429,7 @@
 "SL": [
 "Marvin Mims Jr.",
 19,
-79
+78
 ],
 "TE": [
 "Evan Engram",
@@ -3504,7 +3504,7 @@
 "coach": "Sean Payton",
 "tr": {
 "ol": 84,
-"dr": 89
+"dr": 88
 }
 },
 {
@@ -3540,12 +3540,12 @@
 "X": [
 "Josh Downs",
 12,
-92
+91
 ],
 "Z": [
 "Keenan Allen",
 3,
-91
+92
 ],
 "SL": [
 "Darius Slayton",
@@ -3624,7 +3624,7 @@
 },
 "coach": "Shane Steichen",
 "tr": {
-"ol": 81,
+"ol": 82,
 "dr": 82
 }
 },
@@ -3651,7 +3651,7 @@
 "QB": [
 "Jalen Hurts",
 1,
-81
+80
 ],
 "RB": [
 "Saquon Barkley",
@@ -3787,7 +3787,7 @@
 "Z": [
 "Devaughn Vele",
 14,
-91
+90
 ],
 "SL": [
 "Barion Brown",
@@ -3866,8 +3866,8 @@
 },
 "coach": "Kellen Moore",
 "tr": {
-"ol": 75,
-"dr": 77
+"ol": 76,
+"dr": 76
 }
 },
 {
@@ -3893,17 +3893,17 @@
 "QB": [
 "Josh Allen",
 17,
-88
+92
 ],
 "RB": [
 "James Cook",
 4,
-76
+78
 ],
 "X": [
 "DJ Moore",
 2,
-90
+92
 ],
 "Z": [
 "Khalil Shakir",
@@ -3913,7 +3913,7 @@
 "SL": [
 "Keon Coleman",
 0,
-85
+86
 ],
 "TE": [
 "Dalton Kincaid",
@@ -3987,7 +3987,7 @@
 },
 "coach": "Joe Brady",
 "tr": {
-"ol": 86,
+"ol": 87,
 "dr": 82
 }
 }
