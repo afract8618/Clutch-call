@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-21T18:55Z",
+"updated": "2026-12-22T16:44Z",
 "season": 2026,
 "drives": [
 {
@@ -30,7 +30,7 @@
 "RB": [
 "Bijan Robinson",
 7,
-88
+87
 ],
 "X": [
 "Drake London",
@@ -272,7 +272,7 @@
 "RB": [
 "Jonah Coleman",
 20,
-82
+81
 ],
 "X": [
 "Pat Bryant",
@@ -509,7 +509,7 @@
 "QB": [
 "Baker Mayfield",
 6,
-76
+75
 ],
 "RB": [
 "Bucky Irving",
@@ -751,7 +751,7 @@
 "QB": [
 "Mason Rudolph",
 2,
-77
+76
 ],
 "RB": [
 "Jaylen Warren",
@@ -1260,7 +1260,7 @@
 "TE": [
 "Chig Okonkwo",
 85,
-87
+86
 ],
 "LT": [
 "Brandon Coleman",
@@ -1381,7 +1381,7 @@
 "TE": [
 "Chig Okonkwo",
 85,
-87
+86
 ],
 "LT": [
 "Brandon Coleman",
@@ -1934,7 +1934,7 @@
 },
 "coach": "Brian Schottenheimer",
 "tr": {
-"ol": 88,
+"ol": 87,
 "dr": 80
 }
 },
@@ -3317,7 +3317,7 @@
 "TE": [
 "Darnell Washington",
 80,
-86
+85
 ],
 "LT": [
 "Troy Fautanu",
@@ -3624,7 +3624,7 @@
 },
 "coach": "Brian Schottenheimer",
 "tr": {
-"ol": 88,
+"ol": 87,
 "dr": 83
 }
 },
@@ -3745,7 +3745,7 @@
 },
 "coach": "Brian Schottenheimer",
 "tr": {
-"ol": 88,
+"ol": 87,
 "dr": 81
 }
 },
