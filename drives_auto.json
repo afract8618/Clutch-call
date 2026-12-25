@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-24T16:29Z",
+"updated": "2026-12-25T16:34Z",
 "season": 2026,
 "drives": [
 {
@@ -529,7 +529,7 @@
 "SL": [
 "Ted Hurst III",
 17,
-88
+87
 ],
 "TE": [
 "Cade Otton",
@@ -846,7 +846,7 @@
 "coach": "Mike McCarthy",
 "tr": {
 "ol": 80,
-"dr": 83
+"dr": 86
 }
 },
 {
@@ -882,7 +882,7 @@
 "X": [
 "DeVonta Smith",
 6,
-92
+93
 ],
 "Z": [
 "Darius Cooper",
@@ -897,7 +897,7 @@
 "TE": [
 "Dallas Goedert",
 88,
-86
+87
 ],
 "LT": [
 "Jordan Mailata",
@@ -1209,7 +1209,7 @@
 "coach": "Jesse Minter",
 "tr": {
 "ol": 80,
-"dr": 83
+"dr": 86
 }
 },
 {
@@ -1618,7 +1618,7 @@
 "SL": [
 "Jerry Jeudy",
 3,
-87
+86
 ],
 "TE": [
 "Harold Fannin Jr.",
@@ -1693,7 +1693,7 @@
 "coach": "Todd Monken",
 "tr": {
 "ol": 73,
-"dr": 83
+"dr": 86
 }
 },
 {
@@ -1739,7 +1739,7 @@
 "SL": [
 "Jerry Jeudy",
 3,
-87
+86
 ],
 "TE": [
 "Harold Fannin Jr.",
@@ -2344,7 +2344,7 @@
 "SL": [
 "Jerry Jeudy",
 3,
-87
+86
 ],
 "TE": [
 "Harold Fannin Jr.",
@@ -2540,7 +2540,7 @@
 "coach": "Dan Campbell",
 "tr": {
 "ol": 85,
-"dr": 85
+"dr": 84
 }
 },
 {
@@ -2808,7 +2808,7 @@
 "QB": [
 "Jalon Daniels",
 10,
-72
+73
 ],
 "RB": [
 "Bucky Irving",
@@ -2828,7 +2828,7 @@
 "SL": [
 "Ted Hurst III",
 17,
-88
+87
 ],
 "TE": [
 "Cade Otton",
@@ -3181,7 +3181,7 @@
 "X": [
 "DeVonta Smith",
 6,
-92
+93
 ],
 "Z": [
 "Dontayvion Wicks",
@@ -3196,7 +3196,7 @@
 "TE": [
 "Dallas Goedert",
 88,
-86
+87
 ],
 "LT": [
 "Jordan Mailata",
@@ -3387,7 +3387,7 @@
 "coach": "Mike McCarthy",
 "tr": {
 "ol": 80,
-"dr": 84
+"dr": 83
 }
 },
 {
@@ -3625,7 +3625,7 @@
 "coach": "Brian Schottenheimer",
 "tr": {
 "ol": 87,
-"dr": 83
+"dr": 86
 }
 },
 {
@@ -3987,8 +3987,8 @@
 },
 "coach": "Shane Steichen",
 "tr": {
-"ol": 81,
-"dr": 83
+"ol": 82,
+"dr": 86
 }
 },
 {
@@ -4024,7 +4024,7 @@
 "X": [
 "DeVonta Smith",
 6,
-92
+93
 ],
 "Z": [
 "Dontayvion Wicks",
@@ -4039,7 +4039,7 @@
 "TE": [
 "Dallas Goedert",
 88,
-86
+87
 ],
 "LT": [
 "Jordan Mailata",
@@ -4351,7 +4351,7 @@
 "coach": "Joe Brady",
 "tr": {
 "ol": 86,
-"dr": 83
+"dr": 86
 }
 }
 ]
