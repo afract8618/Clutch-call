@@ -1,7 +1,249 @@
 {
-"updated": "2026-12-25T16:34Z",
+"updated": "2026-12-26T15:41Z",
 "season": 2026,
 "drives": [
+{
+"id": "a202616gbchigb",
+"game": "2026 · Week 16",
+"date": "Dec 25, 2026",
+"team": "Packers",
+"opp": "Bears",
+"my": 13,
+"op": 21,
+"t": 150,
+"yl": 10,
+"to": 1,
+"w": "clear",
+"late": true,
+"week": 16,
+"real": {
+"res": "loss",
+"short": "TD with 1:21 left",
+"text": "Down 8 with 2:30 left at their own 10, the Packers went 8 plays. Jordan Love hit Savion Williams for a 14-yard touchdown with 1:21 left. Final: Packers 19, Bears 21."
+},
+"roster": {
+"QB": [
+"Jordan Love",
+10,
+92
+],
+"RB": [
+"Josh Jacobs",
+8,
+76
+],
+"X": [
+"Christian Watson",
+9,
+95
+],
+"Z": [
+"Matthew Golden",
+0,
+95
+],
+"SL": [
+"Savion Williams",
+83,
+85
+],
+"TE": [
+"Jonnu Smith",
+18,
+77
+],
+"LT": [
+"Jordan Morgan",
+77
+],
+"LG": [
+"Laken Tomlinson",
+72
+],
+"C": [
+"Sean Rhyan",
+75
+],
+"RG": [
+"Kevin Zeitler",
+70
+],
+"RT": [
+"Anthony Belton",
+71
+],
+"DE1": [
+"Montez Sweat",
+98
+],
+"DT1": [
+"Grady Jarrett",
+50
+],
+"DT2": [
+"Jeffery Simmons",
+99
+],
+"DE2": [
+"James Lynch",
+97
+],
+"LB1": [
+"D'Marco Jackson",
+48
+],
+"LB2": [
+"T.J. Edwards",
+53
+],
+"LB3": [
+"Noah Sewell",
+44
+],
+"CB1": [
+"Jaylon Johnson",
+1
+],
+"CB2": [
+"Malik Muhammad",
+24
+],
+"S1": [
+"Dillon Thieneman",
+31
+],
+"S2": [
+"Cam Lewis",
+21
+]
+},
+"coach": "Matt LaFleur",
+"tr": {
+"ol": 78,
+"dr": 85
+}
+},
+{
+"id": "a202616bufdenbuf",
+"game": "2026 · Week 16",
+"date": "Dec 25, 2026",
+"team": "Bills",
+"opp": "Broncos",
+"my": 17,
+"op": 20,
+"t": 85,
+"yl": 37,
+"to": 1,
+"w": "clear",
+"late": true,
+"week": 16,
+"real": {
+"res": "win",
+"short": "TD with 1:17 left",
+"text": "Down 3 with 1:25 left at their own 37, the Bills went 4 plays. Josh Allen hit DJ Moore for a 46-yard touchdown with 1:17 left. Final: Bills 24, Broncos 20."
+},
+"roster": {
+"QB": [
+"Josh Allen",
+17,
+93
+],
+"RB": [
+"James Cook",
+4,
+80
+],
+"X": [
+"DJ Moore",
+2,
+93
+],
+"Z": [
+"Khalil Shakir",
+10,
+94
+],
+"SL": [
+"Keon Coleman",
+0,
+86
+],
+"TE": [
+"Dalton Kincaid",
+86,
+91
+],
+"LT": [
+"Dion Dawkins",
+73
+],
+"LG": [
+"Alec Anderson",
+70
+],
+"C": [
+"Connor McGovern",
+66
+],
+"RG": [
+"O'Cyrus Torrence",
+64
+],
+"RT": [
+"Spencer Brown",
+79
+],
+"DE1": [
+"Zach Allen",
+99
+],
+"DT1": [
+"D.J. Jones",
+93
+],
+"DT2": [
+"Nik Bonitto",
+15
+],
+"DE2": [
+"Tyler Onyedim",
+98
+],
+"LB1": [
+"Jonathon Cooper",
+0
+],
+"LB2": [
+"Alex Singleton",
+49
+],
+"LB3": [
+"Justin Strnad",
+40
+],
+"CB1": [
+"Pat Surtain II",
+2
+],
+"CB2": [
+"Riley Moss",
+21
+],
+"S1": [
+"Talanoa Hufanga",
+9
+],
+"S2": [
+"Brandon Jones",
+22
+]
+},
+"coach": "Joe Brady",
+"tr": {
+"ol": 86,
+"dr": 83
+}
+},
 {
 "id": "a202615atlwasatl",
 "game": "2026 · Week 15",
@@ -40,7 +282,7 @@
 "Z": [
 "Jahan Dotson",
 4,
-90
+89
 ],
 "SL": [
 "Zachariah Branch",
@@ -50,7 +292,7 @@
 "TE": [
 "Kyle Pitts",
 8,
-88
+87
 ],
 "LT": [
 "Jake Matthews",
@@ -272,12 +514,12 @@
 "RB": [
 "Jonah Coleman",
 20,
-81
+82
 ],
 "X": [
 "Pat Bryant",
 13,
-90
+92
 ],
 "Z": [
 "Jaylen Waddle",
@@ -388,7 +630,7 @@
 "QB": [
 "Geno Smith",
 7,
-86
+87
 ],
 "RB": [
 "Breece Hall",
@@ -408,7 +650,7 @@
 "SL": [
 "Omar Cooper Jr.",
 11,
-85
+84
 ],
 "TE": [
 "Mason Taylor",
@@ -482,8 +724,8 @@
 },
 "coach": "Aaron Glenn",
 "tr": {
-"ol": 76,
-"dr": 84
+"ol": 75,
+"dr": 83
 }
 },
 {
@@ -604,7 +846,7 @@
 "coach": "Todd Bowles",
 "tr": {
 "ol": 80,
-"dr": 81
+"dr": 82
 }
 },
 {
@@ -640,7 +882,7 @@
 "X": [
 "Simi Fehoko",
 80,
-76
+75
 ],
 "Z": [
 "Harrison Wallace III",
@@ -655,7 +897,7 @@
 "TE": [
 "Trey McBride",
 85,
-94
+93
 ],
 "LT": [
 "Josh Fryar",
@@ -882,7 +1124,7 @@
 "X": [
 "DeVonta Smith",
 6,
-93
+92
 ],
 "Z": [
 "Darius Cooper",
@@ -897,7 +1139,7 @@
 "TE": [
 "Dallas Goedert",
 88,
-87
+86
 ],
 "LT": [
 "Jordan Mailata",
@@ -993,7 +1235,7 @@
 "QB": [
 "Caleb Williams",
 18,
-91
+90
 ],
 "RB": [
 "D'Andre Swift",
@@ -1018,7 +1260,7 @@
 "TE": [
 "Colston Loveland",
 84,
-87
+88
 ],
 "LT": [
 "Theo Benedet",
@@ -1240,7 +1482,7 @@
 "RB": [
 "Rachaad White",
 1,
-79
+78
 ],
 "X": [
 "Stefon Diggs",
@@ -1361,7 +1603,7 @@
 "RB": [
 "Rachaad White",
 1,
-79
+78
 ],
 "X": [
 "Stefon Diggs",
@@ -1571,7 +1813,7 @@
 },
 "coach": "Dave Canales",
 "tr": {
-"ol": 84,
+"ol": 83,
 "dr": 76
 }
 },
@@ -1934,7 +2176,7 @@
 },
 "coach": "Brian Schottenheimer",
 "tr": {
-"ol": 87,
+"ol": 88,
 "dr": 80
 }
 },
@@ -1961,7 +2203,7 @@
 "QB": [
 "Caleb Williams",
 18,
-91
+90
 ],
 "RB": [
 "D'Andre Swift",
@@ -1986,7 +2228,7 @@
 "TE": [
 "Colston Loveland",
 84,
-87
+88
 ],
 "LT": [
 "Theo Benedet",
@@ -2092,7 +2334,7 @@
 "X": [
 "Michael Wilson",
 14,
-91
+90
 ],
 "Z": [
 "Kendrick Bourne",
@@ -2107,7 +2349,7 @@
 "TE": [
 "Trey McBride",
 85,
-94
+93
 ],
 "LT": [
 "Jayden Williams",
@@ -2460,7 +2702,7 @@
 "Z": [
 "Jameson Williams",
 1,
-94
+93
 ],
 "SL": [
 "Isaac TeSlaa",
@@ -2566,7 +2808,7 @@
 "QB": [
 "Matthew Stafford",
 9,
-87
+86
 ],
 "RB": [
 "Kyren Williams",
@@ -2781,8 +3023,8 @@
 },
 "coach": "Mike Macdonald",
 "tr": {
-"ol": 75,
-"dr": 84
+"ol": 76,
+"dr": 83
 }
 },
 {
@@ -3050,7 +3292,7 @@
 "QB": [
 "Matthew Stafford",
 9,
-87
+86
 ],
 "RB": [
 "Kyren Williams",
@@ -3145,7 +3387,7 @@
 "coach": "Sean McVay",
 "tr": {
 "ol": 86,
-"dr": 82
+"dr": 81
 }
 },
 {
@@ -3181,7 +3423,7 @@
 "X": [
 "DeVonta Smith",
 6,
-93
+92
 ],
 "Z": [
 "Dontayvion Wicks",
@@ -3196,7 +3438,7 @@
 "TE": [
 "Dallas Goedert",
 88,
-87
+86
 ],
 "LT": [
 "Jordan Mailata",
@@ -3387,7 +3629,7 @@
 "coach": "Mike McCarthy",
 "tr": {
 "ol": 80,
-"dr": 83
+"dr": 84
 }
 },
 {
@@ -3413,7 +3655,7 @@
 "QB": [
 "Matthew Stafford",
 9,
-87
+86
 ],
 "RB": [
 "Kyren Williams",
@@ -3624,7 +3866,7 @@
 },
 "coach": "Brian Schottenheimer",
 "tr": {
-"ol": 87,
+"ol": 88,
 "dr": 86
 }
 },
@@ -3745,8 +3987,8 @@
 },
 "coach": "Brian Schottenheimer",
 "tr": {
-"ol": 87,
-"dr": 81
+"ol": 88,
+"dr": 82
 }
 },
 {
@@ -3792,7 +4034,7 @@
 "SL": [
 "Marvin Mims Jr.",
 19,
-78
+79
 ],
 "TE": [
 "Evan Engram",
@@ -4024,7 +4266,7 @@
 "X": [
 "DeVonta Smith",
 6,
-93
+92
 ],
 "Z": [
 "Dontayvion Wicks",
@@ -4039,7 +4281,7 @@
 "TE": [
 "Dallas Goedert",
 88,
-87
+86
 ],
 "LT": [
 "Jordan Mailata",
@@ -4160,7 +4402,7 @@
 "TE": [
 "Juwan Johnson",
 83,
-89
+88
 ],
 "LT": [
 "Kelvin Banks Jr.",
@@ -4261,17 +4503,17 @@
 "RB": [
 "James Cook",
 4,
-77
+80
 ],
 "X": [
 "DJ Moore",
 2,
-92
+93
 ],
 "Z": [
 "Khalil Shakir",
 10,
-93
+94
 ],
 "SL": [
 "Keon Coleman",
