@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-26T15:41Z",
+"updated": "2026-12-27T16:09Z",
 "season": 2026,
 "drives": [
 {
@@ -45,7 +45,7 @@
 "SL": [
 "Savion Williams",
 83,
-85
+86
 ],
 "TE": [
 "Jonnu Smith",
@@ -292,7 +292,7 @@
 "TE": [
 "Kyle Pitts",
 8,
-87
+88
 ],
 "LT": [
 "Jake Matthews",
@@ -361,7 +361,7 @@
 },
 "coach": "Kevin Stefanski",
 "tr": {
-"ol": 83,
+"ol": 84,
 "dr": 82
 }
 },
@@ -1477,22 +1477,22 @@
 "QB": [
 "Jayden Daniels",
 5,
-80
+82
 ],
 "RB": [
 "Rachaad White",
 1,
-78
+80
 ],
 "X": [
 "Stefon Diggs",
 3,
-92
+91
 ],
 "Z": [
 "Antonio Williams",
 14,
-90
+91
 ],
 "SL": [
 "Treylon Burks",
@@ -1502,7 +1502,7 @@
 "TE": [
 "Chig Okonkwo",
 85,
-86
+87
 ],
 "LT": [
 "Brandon Coleman",
@@ -1572,7 +1572,7 @@
 "coach": "Dan Quinn",
 "tr": {
 "ol": 82,
-"dr": 79
+"dr": 80
 }
 },
 {
@@ -1598,22 +1598,22 @@
 "QB": [
 "Jayden Daniels",
 5,
-80
+82
 ],
 "RB": [
 "Rachaad White",
 1,
-78
+80
 ],
 "X": [
 "Stefon Diggs",
 3,
-92
+91
 ],
 "Z": [
 "Antonio Williams",
 14,
-90
+91
 ],
 "SL": [
 "Treylon Burks",
@@ -1623,7 +1623,7 @@
 "TE": [
 "Chig Okonkwo",
 85,
-86
+87
 ],
 "LT": [
 "Brandon Coleman",
@@ -1813,7 +1813,7 @@
 },
 "coach": "Dave Canales",
 "tr": {
-"ol": 83,
+"ol": 84,
 "dr": 76
 }
 },
@@ -2177,7 +2177,7 @@
 "coach": "Brian Schottenheimer",
 "tr": {
 "ol": 88,
-"dr": 80
+"dr": 79
 }
 },
 {
@@ -4160,7 +4160,7 @@
 "TE": [
 "Tyler Warren",
 84,
-89
+90
 ],
 "LT": [
 "Bernhard Raimann",
@@ -4402,7 +4402,7 @@
 "TE": [
 "Juwan Johnson",
 83,
-88
+89
 ],
 "LT": [
 "Kelvin Banks Jr.",
