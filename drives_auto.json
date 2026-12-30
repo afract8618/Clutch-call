@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-28T20:00Z",
+"updated": "2026-12-30T20:36Z",
 "season": 2026,
 "drives": [
 {
@@ -119,7 +119,7 @@
 },
 "coach": "Matt LaFleur",
 "tr": {
-"ol": 78,
+"ol": 79,
 "dr": 84
 }
 },
@@ -724,7 +724,7 @@
 },
 "coach": "Sean Payton",
 "tr": {
-"ol": 84,
+"ol": 85,
 "dr": 74
 }
 },
@@ -751,7 +751,7 @@
 "QB": [
 "Geno Smith",
 7,
-87
+88
 ],
 "RB": [
 "Breece Hall",
@@ -1451,7 +1451,7 @@
 "coach": "Ben Johnson",
 "tr": {
 "ol": 84,
-"dr": 77
+"dr": 79
 }
 },
 {
@@ -1603,7 +1603,7 @@
 "RB": [
 "Rachaad White",
 1,
-79
+80
 ],
 "X": [
 "Stefon Diggs",
@@ -1724,7 +1724,7 @@
 "RB": [
 "Rachaad White",
 1,
-79
+80
 ],
 "X": [
 "Stefon Diggs",
@@ -2298,7 +2298,7 @@
 "coach": "Brian Schottenheimer",
 "tr": {
 "ol": 87,
-"dr": 78
+"dr": 77
 }
 },
 {
@@ -2660,7 +2660,7 @@
 },
 "coach": "Zac Taylor",
 "tr": {
-"ol": 82,
+"ol": 83,
 "dr": 74
 }
 },
@@ -2823,7 +2823,7 @@
 "Z": [
 "Jameson Williams",
 1,
-93
+94
 ],
 "SL": [
 "Isaac TeSlaa",
@@ -2902,7 +2902,7 @@
 },
 "coach": "Dan Campbell",
 "tr": {
-"ol": 85,
+"ol": 84,
 "dr": 84
 }
 },
@@ -2929,7 +2929,7 @@
 "QB": [
 "Matthew Stafford",
 9,
-86
+87
 ],
 "RB": [
 "Kyren Williams",
@@ -3312,7 +3312,7 @@
 "SL": [
 "Devontez Walker",
 81,
-78
+79
 ],
 "TE": [
 "Mark Andrews",
@@ -3377,7 +3377,7 @@
 ],
 "S1": [
 "Jessie Bates",
-0
+3
 ],
 "S2": [
 "Xavier Watts",
@@ -3413,7 +3413,7 @@
 "QB": [
 "Matthew Stafford",
 9,
-86
+87
 ],
 "RB": [
 "Kyren Williams",
@@ -3776,7 +3776,7 @@
 "QB": [
 "Matthew Stafford",
 9,
-86
+87
 ],
 "RB": [
 "Kyren Williams",
@@ -4229,7 +4229,7 @@
 },
 "coach": "Sean Payton",
 "tr": {
-"ol": 84,
+"ol": 85,
 "dr": 87
 }
 },
@@ -4350,7 +4350,7 @@
 },
 "coach": "Shane Steichen",
 "tr": {
-"ol": 83,
+"ol": 84,
 "dr": 86
 }
 },
@@ -4593,7 +4593,7 @@
 "coach": "Kellen Moore",
 "tr": {
 "ol": 78,
-"dr": 77
+"dr": 79
 }
 },
 {
